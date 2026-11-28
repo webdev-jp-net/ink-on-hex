@@ -1,0 +1,3 @@
+[install]
+# 公開から7日（秒）たっていない版は入れない
+minimumReleaseAge = 604800
