@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "npmPackageScanner": {
+      "url": "https://www.package-scanner.dev/api/mcp"
+    }
+  }
+}
